@@ -2,6 +2,12 @@ A neighborhood is a set of *n* nodes where the assumption is that at least 2 of 
 
 If this assumption fails, then the network has gone down and can only be returning when a sufficient number of nodes are up.
 
+This code uses Kademlia python code here:
+https://github.com/bmuller/kademlia
+
+And also the rcpupd code here:
+https://github.com/bmuller/rpcudp
+
 **Case 1:  Only One Neighborhood exists**
 
 It is assumed that the initiator (an IP address external to the network) has access to a trusted node. It is also assumed that none of the nodes are down.
